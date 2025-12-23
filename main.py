@@ -1,0 +1,43 @@
+from turtle import *
+import math
+speed(10)
+bgcolor("black")
+pencolor("aqua")
+penup()
+goto(0,-200)
+pendown()
+circle(200)
+#Draw hour marks
+penup()
+goto(0,0)
+for i in range(12):
+    setheading(90-i*30)
+    forward(180)
+    pendown()
+    forward(20)
+    penup()
+    goto(0,0)
+for i in range(18):
+    setheading(90-i*20)
+    forward(190)
+    pendown()
+    forward(10)
+    penup()
+    goto(0,0)
+for i in range(36):
+    setheading(90-i*10)
+    forward(190)
+    pendown()
+    forward(10)
+    penup()
+    goto(0,0)
+pendown()
+right(10)
+forward(150)
+penup()
+goto(0,0)
+pendown()
+left(90)
+forward(100)
+done()
+    
